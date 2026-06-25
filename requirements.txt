@@ -13,3 +13,5 @@ DDGS
 requests
 datetime
 pandasai
+scikit-learn
+scipy
